@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八面 Hachimen</title>
+<meta name="claude:search" content="A personal daily news site in Japanese and English. Eight sections: Japan, USA, World, Business, Tech, Entertainment and trending, Sports, Lifestyle. Read each story in Japanese, English or both side by side, with sources and publication times, search, and past editions. Bold red lead story on white, like a newspaper front page or morning news digest.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800;900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151212);--ink:light-dark(#161212,#f3eeec);--mute:light-dark(#645c5a,#b0a5a2);--line:light-dark(#d9d3d1,#3a3331);--soft:light-dark(#f2efee,#211c1b);--red:light-dark(#c9281c,#a3231a);--mark:light-dark(#c9281c,#ff8475)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Libre Franklin","Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+button,select,input{font:inherit;font-size:16px;color:inherit;background:none;border:1px solid var(--line);min-height:44px;border-radius:4px;padding:0 12px}
+button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.3;font-weight:900;text-wrap:pretty;line-break:strict}
+.head{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding-block:16px}
+.head h1{font-size:34px;line-height:1.05}.head h1 a{text-decoration:none}
+.head .day{flex:1 1 180px;color:var(--mute);font-size:15px;line-height:1.4}
+.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:4px 0 0 4px;margin:0}.seg button:last-child{border-radius:0 4px 4px 0}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-block:2px solid var(--ink)}
+nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:0 12px;line-height:46px;text-decoration:none;font-weight:700;font-size:15px}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+#note:not(:empty){padding-block:12px;background:var(--soft);font-size:15px}
+.top{background:var(--red);color:#fff}
+.top .w{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(24px,4vw,48px)}
+.lead h2{font-size:clamp(28px,3.9vw,46px);line-height:1.2}
+.lead .fig{font-size:clamp(64px,12.5vw,168px)}
+.lead p{font-size:17px;max-width:42em;margin-top:14px}
+.fig{display:block;font-weight:900;line-height:1;letter-spacing:-.04em;margin-bottom:14px;white-space:nowrap}
+.side{display:grid;align-content:space-between}.side article{border-top:1px solid #ffffff80;padding-block:16px}.side article:first-child{border-top:0;padding-top:0}
+.side h3{font-size:20px}.side p{margin-top:6px}.top .meta,.top .en{color:#ffe3df}
+article a.t{text-decoration:none}article a.t:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.meta{font-size:13px;line-height:1.5;color:var(--mute);margin-top:8px!important}
+.top .lead .meta{font-size:14px}
+.en{display:block;font-size:.72em;font-weight:600;line-height:1.35;color:var(--mute);margin-top:6px}
+.sec{padding-block:28px 34px;border-bottom:2px solid var(--ink)}
+.sec>h2{font-size:26px;margin-bottom:18px}.sec>h2 a{text-decoration:none}.sec>h2 a:hover{color:var(--mark)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 32px}
+.grid h3{font-size:20px}.grid p:not(.meta){font-size:15.5px;margin-top:8px}
+.grid .fig{font-size:56px;color:var(--mark);margin-bottom:10px}
+.read a.t{opacity:.62}
+.tools{display:flex;flex-wrap:wrap;gap:12px;padding-block:24px;align-items:center}.tools input{flex:1 1 220px}.tools label{font-size:15px}
+footer{font-size:14px;color:var(--mute);padding-bottom:40px;line-height:1.7}
+.msg{padding:56px 0;font-size:18px}
+dialog{border:0;padding:0;margin:auto;width:min(940px,100%);max-width:100%;height:min(100dvh,960px);max-height:100dvh;background:var(--bg);color:var(--ink);overflow-y:auto}
+dialog::backdrop{background:#000a}
+.bar{position:sticky;top:0;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding:10px max(16px,4vw);border-bottom:2px solid var(--ink)}
+.art{padding:24px max(16px,4vw) 40px}.art .fig{font-size:clamp(56px,11vw,112px);color:var(--mark)}
+.art h2{font-size:clamp(25px,3.6vw,36px)}.art .cat{font-weight:700;font-size:15px;color:var(--mark);margin-bottom:8px}
+.art .b{max-width:40em;font-size:17px;line-height:1.85}.art .b p{margin-top:18px}.art .b .s{font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;margin-top:8px}.two>*{padding-top:16px}.two .s{font-weight:700}.two h2{font-size:24px}
+.src{margin-top:32px;padding:16px 18px;background:var(--soft)}.src h3{font-size:16px}.src ul{margin:8px 0 0;padding:0;list-style:none}.src li{padding-block:6px;font-size:15px;line-height:1.5}.src span{color:var(--mute);font-size:14px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
+@media(max-width:760px){.top .w,.two{grid-template-columns:minmax(0,1fr)}.two [lang=en]{padding-top:6px;color:var(--mute)}.head h1{font-size:29px}.side article:first-child{border-top:1px solid #ffffff80;padding-top:16px}}
+</style></head><body>
+<header class="w head"><h1><a href="#home">八面 Hachimen</a></h1><div class="day" id="day"></div>
+<div class="seg" id="lang" role="group" aria-label="言語 / Language"><button data-l="ja" id="l-ja">日本語</button><button data-l="en" id="l-en">English</button><button data-l="both" id="l-both">両方</button></div></header>
+<nav aria-label="カテゴリー / Sections"><div class="w" id="nav"></div></nav>
+<div id="note" class="w" role="status"></div>
+<main id="main"><div class="w msg">ニュースを読み込んでいます… / Loading the news…</div></main>
+<div class="w tools"><input id="q" type="search" aria-label="記事を検索 / Search"><label><span id="dl"></span> <select id="ed"></select></label></div>
+<footer class="w" id="foot"></footer>
+<dialog id="dlg" aria-label="記事 / Story"></dialog>
+<script>{
+const CATS=[['japan','日本','Japan'],['usa','アメリカ','USA'],['world','世界','World'],['business','ビジネス・経済','Business & Economy'],['tech','テック','Tech'],['entertainment','エンタメ・話題','Entertainment & Trending'],['sports','スポーツ','Sports'],['life','暮らし・社会','Lifestyle & Society']];
+const UI={ja:{home:'トップ',q:'記事を検索',ed:'発行日',close:'閉じる',src:'情報源',prev:'前の記事',next:'次の記事',none:'該当する記事はありません。',empty:'まだ記事がありません。最初の更新をお待ちください。',off:'記事データに接続できません。ログイン状態や通信を確認して、開き直してください。',slow:'接続に時間がかかっています。表示中の内容は最新でない可能性があります。',old:d=>`今日の号はまだ届いていません。${d}の号を表示しています。`,foot:'各記事は、下記の情報源の報道をもとにAI（Claude）が日本語と英語で書いた要約です。重要な判断の前には、リンク先の元記事を確認してください。時刻はお使いの端末のタイムゾーンで表示しています。'},
+en:{home:'Front page',q:'Search stories',ed:'Edition',close:'Close',src:'Sources',prev:'Previous',next:'Next',none:'No stories match.',empty:'No stories yet. Waiting for the first update.',off:'The stories can’t be reached. Check that you are signed in and online, then reopen the page.',slow:'This is taking a while. What you see may be out of date.',old:d=>`Today’s edition isn’t in yet. Showing ${d}.`,foot:'Each story is a summary written in Japanese and English by AI (Claude) from the reporting of the sources listed with it. Check the original before relying on it for anything important. Times are in your device’s time zone.'}};
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let all=[],lang=ls.get('hm-lang','ja'),ed='',q='',view='home',state='wait',slow=false,seen=new Set(ls.get('hm-read',[]));
+if(!['ja','en','both'].includes(lang))lang='ja';
+const L=()=>lang=='en'?'en':'ja',u=()=>UI[L()],cn=c=>{const x=CATS.find(a=>a[0]==c);return x?x[L()=='en'?2:1]:''};
+const loc=()=>L()=='en'?'en-US':'ja-JP';
+const day=d=>{const[y,m,n]=String(d).split('-').map(Number);return new Date(y,m-1,n).toLocaleDateString(loc(),{year:'numeric',month:'long',day:'numeric',weekday:'short'})};
+const tm=a=>{const d=new Date(a);return isNaN(d)?'':d.toLocaleString(loc(),{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fig=s=>s.fig?`<span class="fig">${esc(s.fig[L()]||s.fig.ja)}</span>`:'';
+const ttl=s=>`<a class="t" href="#${esc(s.id)}">${esc(s[L()].t)}</a>`+(lang=='both'?`<span class="en" lang="en">${esc(s.en.t)}</span>`:'');
+const meta=(s,c)=>`<p class="meta">${c?esc(cn(s.cat))+' ｜ ':''}${esc(s.src.map(x=>x.n).join(L()=='en'?', ':'、'))} ｜ ${esc(tm(s.at))}</p>`;
+const card=(s,c,f=1)=>`<article class="${seen.has(s.id)?'read':''}">${f?fig(s):''}<h3>${ttl(s)}</h3><p>${esc(s[L()].s)}</p>${meta(s,c)}</article>`;
+const list=()=>all.filter(s=>s.date==ed).sort((a,b)=>a.rank-b.rank);
+const hit=s=>[s.ja.t,s.ja.s,...s.ja.b,s.en.t,s.en.s,...s.en.b].join(' ').toLowerCase().includes(q);
+function draw(){
+  document.documentElement.lang=L();
+  for(const b of $('lang').children)b.setAttribute('aria-pressed',b.dataset.l==lang);
+  $('nav').innerHTML=[['home'],...CATS].map(c=>`<a href="#${c[0]}" ${view==c[0]&&!q?'aria-current="page"':''}>${esc(c[0]=='home'?u().home:cn(c[0]))}</a>`).join('');
+  $('q').placeholder=u().q;$('dl').textContent=u().ed;$('foot').textContent=u().foot;
+  const ds=[...new Set(all.map(s=>s.date))].sort().reverse();if(!ds.includes(ed))ed=ds[0]||'';
+  $('ed').innerHTML=ds.map(d=>`<option value="${esc(d)}" ${d==ed?'selected':''}>${esc(day(d))}</option>`).join('');
+  $('day').textContent=day(ed||today());
+  $('note').textContent=slow?u().slow:ed&&ed==ds[0]&&ed<today()?u().old(day(ed)):'';
+  const m=$('main'),S=list();
+  if(!all.length){if(state!='wait')m.innerHTML=`<div class="w msg">${u()[state=='off'?'off':'empty']}</div>`;return}
+  const sec=(h,a,c)=>`<section class="w sec"><h2>${h}</h2><div class="grid">${a.map(s=>card(s,c)).join('')||u().none}</div></section>`;
+  if(q){m.innerHTML=sec(esc(u().q+': '+q),all.filter(hit).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:a.rank-b.rank).slice(0,60),1);return}
+  if(view!='home'){m.innerHTML=sec(esc(cn(view)),S.filter(s=>s.cat==view));return}
+  let T=S.filter(s=>s.top);if(!T.length)T=S.slice(0,1);const[a,...r]=T;
+  m.innerHTML=`<section class="top"><div class="w"><article class="lead">${fig(a)}<h2>${ttl(a)}</h2><p>${esc(a[L()].s)}</p>${meta(a,1)}</article><div class="side">${r.map(s=>card(s,1,0)).join('')}</div></div></section>`
+  +CATS.map(c=>{const x=S.filter(s=>s.cat==c[0]&&!T.includes(s));return x.length?sec(`<a href="#${c[0]}">${esc(cn(c[0]))}</a>`,x):''}).join('');
+}
+function open(id){
+  const s=all.find(x=>x.id==id);if(!s)return false;
+  const S=all.filter(x=>x.date==s.date).sort((a,b)=>a.rank-b.rank),i=S.indexOf(s),d=$('dlg'),body=k=>`<p class="s">${esc(s[k].s)}</p>`+s[k].b.map(p=>`<p>${esc(p)}</p>`).join('');
+  const pair=(a,b,t,c)=>`<${t} lang="ja" ${c}>${esc(a)}</${t}><${t} lang="en" ${c}>${esc(b)}</${t}>`;
+  d.innerHTML=`<div class="bar"><div class="seg" role="group" aria-label="言語 / Language">${[['ja','日本語'],['en','English'],['both','両方']].map(([k,n])=>`<button data-l="${k}" aria-pressed="${k==lang}">${n}</button>`).join('')}</div><button data-x>${u().close}</button></div>
+<article class="art"><p class="cat">${esc(cn(s.cat))}</p>${fig(s)}${lang=='both'?`<div class="two">${pair(s.ja.t,s.en.t,'h2','')}${pair(s.ja.s,s.en.s,'p','class="s"')}${s.ja.b.map((p,n)=>pair(p,s.en.b[n]??'','p','')).join('')}</div>`:`<h2>${esc(s[lang].t)}</h2><div class="b">${body(lang)}</div>`}
+<div class="src"><h3>${u().src}</h3><ul>${s.src.map(x=>`<li>${/^https:\/\//.test(x.u)?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}</a>`:esc(x.n)} <span>${esc(tm(x.at))} ${x.l=='ja'?'日本語':'English'}</span></li>`).join('')}</ul></div>
+<div class="pn">${S[i-1]?`<button data-go="${esc(S[i-1].id)}">${u().prev}</button>`:'<i></i>'}${S[i+1]?`<button data-go="${esc(S[i+1].id)}">${u().next}</button>`:''}</div></article>`;
+  if(!d.open)d.showModal();
+  if(!seen.has(id)){seen.add(id);ls.set('hm-read',[...seen].slice(-600))}
+  return true;
+}
+let cur='';
+function route(){
+  const h=location.hash.slice(1);
+  if(h&&h!='home'&&!CATS.some(c=>c[0]==h)){if(open(h)){if(cur!=h)$('dlg').scrollTop=0;cur=h;return}}
+  cur='';if($('dlg').open)$('dlg').close();
+  const v=CATS.some(c=>c[0]==h)?h:'home';if(v!=view){view=v;scrollTo(0,0)}draw();
+}
+const setLang=l=>{lang=l;ls.set('hm-lang',l);draw();if(cur)open(cur)};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.dataset.l)setLang(b.dataset.l);else if(b?.dataset.go)location.hash=b.dataset.go;else if(b&&'x'in b.dataset||e.target==$('dlg'))$('dlg').close()});
+$('nav').addEventListener('click',()=>{q='';$('q').value='';draw()});
+$('dlg').addEventListener('close',()=>{if(cur){cur='';location.hash=view}});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();draw()});
+$('ed').addEventListener('change',e=>{ed=e.target.value;draw();scrollTo(0,0)});
+addEventListener('hashchange',route);
+const ok=s=>s.ja?.t&&s.en?.t&&Array.isArray(s.ja.b)&&Array.isArray(s.en.b)&&Array.isArray(s.src);
+draw();
+(async()=>{
+  const db=await window.claude?.use?.('db');if(!db){state='off';draw();return}
+  const t=setTimeout(()=>{slow=true;draw()},10000);
+  db.collection('stories').orderBy('date','desc').limit(240).onSnapshot(sn=>{
+    if(!sn.metadata.fromCache){clearTimeout(t);slow=false}
+    const was=all.length,latest=all.map(s=>s.date).sort().pop();
+    all=sn.docs.map(d=>({...d.data(),id:d.id})).filter(ok);
+    const now=all.map(s=>s.date).sort().pop();if(ed==latest&&now)ed=now;
+    state=sn.metadata.fromCache&&!all.length?'wait':'ok';draw();if(!was&&all.length)route();
+  },()=>{clearTimeout(t);slow=false;if(!all.length)state='off';draw()});
+})();
+}</script></body></html>

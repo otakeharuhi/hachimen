@@ -28,9 +28,12 @@ nav a[aria-current]{background:var(--ink);color:var(--bg)}
 .top{background:var(--red);color:#fff}
 .top .w{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(24px,4vw,48px)}
 .lead h2{font-size:clamp(28px,3.9vw,46px);line-height:1.2}
-.lead .fig{font-size:clamp(64px,12.5vw,168px)}
+.lead .fig{--fs:clamp(64px,12.5vw,168px)}
 .lead p{font-size:17px;max-width:42em;margin-top:14px}
-.fig{display:block;font-weight:900;line-height:1;letter-spacing:-.04em;margin-bottom:14px;white-space:nowrap}
+.fig{display:block;font-weight:900;line-height:1;letter-spacing:-.04em;margin-bottom:14px;white-space:nowrap;overflow:hidden;max-width:100%}
+:has(>.fig){container-type:inline-size}
+.fig{font-size:var(--fs,56px)}
+@supports (width:1cqi){.fig{font-size:min(var(--fs,56px),calc(96cqi / var(--w,1)))}}
 .side{display:grid;align-content:space-between}.side article{border-top:1px solid #ffffff80;padding-block:16px}.side article:first-child{border-top:0;padding-top:0}
 .side h3{font-size:20px}.side p{margin-top:6px}.top .meta,.top .en{color:#ffe3df}
 article a.t{text-decoration:none}article a.t:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
@@ -41,7 +44,7 @@ article a.t{text-decoration:none}article a.t:hover{text-decoration:underline;tex
 .sec>h2{font-size:26px;margin-bottom:18px}.sec>h2 a{text-decoration:none}.sec>h2 a:hover{color:var(--mark)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 32px}
 .grid h3{font-size:20px}.grid p:not(.meta){font-size:15.5px;margin-top:8px}
-.grid .fig{font-size:56px;color:var(--mark);margin-bottom:10px}
+.grid .fig{--fs:56px;color:var(--mark);margin-bottom:10px}
 .read a.t{opacity:.62}
 .tools{display:flex;flex-wrap:wrap;gap:12px;padding-block:24px;align-items:center}.tools input{flex:1 1 220px}.tools label{font-size:15px}
 footer{font-size:14px;color:var(--mute);padding-bottom:40px;line-height:1.7}
@@ -49,7 +52,7 @@ footer{font-size:14px;color:var(--mute);padding-bottom:40px;line-height:1.7}
 dialog{border:0;padding:0;margin:auto;width:min(940px,100%);max-width:100%;height:min(100dvh,960px);max-height:100dvh;background:var(--bg);color:var(--ink);overflow-y:auto}
 dialog::backdrop{background:#000a}
 .bar{position:sticky;top:0;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding:10px max(16px,4vw);border-bottom:2px solid var(--ink)}
-.art{padding:24px max(16px,4vw) 40px}.art .fig{font-size:clamp(56px,11vw,112px);color:var(--mark)}
+.art{padding:24px max(16px,4vw) 40px}.art .fig{--fs:clamp(56px,11vw,112px);color:var(--mark)}
 .art h2{font-size:clamp(25px,3.6vw,36px)}.art .cat{font-weight:700;font-size:15px;color:var(--mark);margin-bottom:8px}
 .art .b{max-width:40em;font-size:17px;line-height:1.85}.art .b p{margin-top:18px}.art .b .s{font-weight:700}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;margin-top:8px}.two>*{padding-top:16px}.two .s{font-weight:700}.two h2{font-size:24px}
@@ -78,7 +81,7 @@ const loc=()=>L()=='en'?'en-US':'ja-JP';
 const day=d=>{const[y,m,n]=String(d).split('-').map(Number);return new Date(y,m-1,n).toLocaleDateString(loc(),{year:'numeric',month:'long',day:'numeric',weekday:'short'})};
 const tm=a=>{const d=new Date(a);return isNaN(d)?'':d.toLocaleString(loc(),{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})};
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const fig=s=>s.fig?`<span class="fig">${esc(s.fig[L()]||s.fig.ja)}</span>`:'';
+const fig=s=>{if(!s.fig)return'';const v=s.fig[L()]||s.fig.ja,w=[...v].reduce((n,c)=>n+(/[\u3000-\u9fff\uff00-\uffef]/.test(c)?1:.62),0);return`<span class="fig" style="--w:${Math.max(w,1).toFixed(2)}">${esc(v)}</span>`};
 const ttl=s=>`<a class="t" href="#${esc(s.id)}">${esc(s[L()].t)}</a>`+(lang=='both'?`<span class="en" lang="en">${esc(s.en.t)}</span>`:'');
 const meta=(s,c)=>`<p class="meta">${c?esc(cn(s.cat))+' ｜ ':''}${esc(s.src.map(x=>x.n).join(L()=='en'?', ':'、'))} ｜ ${esc(tm(s.at))}</p>`;
 const card=(s,c,f=1)=>`<article class="${seen.has(s.id)?'read':''}">${f?fig(s):''}<h3>${ttl(s)}</h3><p>${esc(s[L()].s)}</p>${meta(s,c)}</article>`;

@@ -131,7 +131,12 @@ addEventListener('hashchange',route);
 const ok=s=>s.ja?.t&&s.en?.t&&Array.isArray(s.ja.b)&&Array.isArray(s.en.b)&&Array.isArray(s.src);
 draw();
 (async()=>{
-  const db=await window.claude?.use?.('db');if(!db){state='off';draw();return}
+  const db=await window.claude?.use?.('db');
+  if(!db){
+    try{const r=await fetch('stories.json',{cache:'no-cache'});if(!r.ok)throw 0;
+      all=(await r.json()).filter(ok).sort((a,b)=>b.date.localeCompare(a.date)||a.rank-b.rank);state='ok';draw();route()}
+    catch(e){state='off';draw()}
+    return}
   const t=setTimeout(()=>{slow=true;draw()},10000);
   db.collection('stories').orderBy('date','desc').limit(240).onSnapshot(sn=>{
     if(!sn.metadata.fromCache){clearTimeout(t);slow=false}

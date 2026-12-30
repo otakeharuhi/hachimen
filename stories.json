@@ -1,5 +1,612 @@
 [
  {
+  "at": "2026-12-30T08:00:00+09:00",
+  "cat": "usa",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "On Tuesday Trump said Secretary of State Marco Rubio was holding talks with Cuban figures on a \"daily basis, an hourly basis\" and that a \"free Cuba\" would come. He offered no details. According to NHK, the Cuban government says it will not negotiate under pressure. The administration says Cuba was developing drones and other weapons that threatened the US, but several defence analysts doubt the drones shown could pose more than a minimal threat.",
+    "At an emergency UN Security Council meeting, Secretary-General Guterres called the strikes a \"violation of international law\" and a \"dangerous escalation\". The Guardian reports that, apart from the US, four of the permanent members – Russia, China, France and the UK – denounced the action or voiced reservations, leaving Washington isolated. US ambassador Mike Waltz replied that the order was given to protect the American homeland.",
+    "More than 150 US international-law experts issued a statement saying there is no legal basis for the attacks or threats. Under the UN Charter, self-defence is generally understood to require an imminent threat. In Congress, Democrats say no imminent threat was shown, while most Republicans back the president."
+   ],
+   "s": "Two days after US strikes on Cuba, Trump says the secretary of state is in daily contact with Cuban officials but gave no details; Havana says it won't talk under pressure.",
+   "t": "Trump says US is talking to Cuba \"daily\" as UN criticism mounts and legal experts see no basis for strikes"
+  },
+  "ja": {
+   "b": [
+    "トランプ大統領は29日、ルビオ国務長官がキューバ側と「日々、時間単位で」協議していると語り、「自由なキューバを実現する」と述べました。ただ協議の中身は説明していません。NHKによると、キューバ政府は圧力のもとでは対話に応じない姿勢です。米政権は、キューバが無人機などを開発し米国の脅威になっていたと攻撃の理由を説明しています。一方、複数の防衛専門家は、公開された無人機が米国への大きな脅威になるとは考えにくいと疑問を示しています。",
+    "国連安全保障理事会の緊急会合では、グテーレス事務総長が攻撃を「国際法違反」で「危険なエスカレーション」と批判しました。英ガーディアン紙によると、米国以外の常任理事国のうち、ロシア、中国、フランス、英国の4カ国が攻撃を非難するか懸念を示し、米国は外交的に孤立しました。米国のウォルツ国連大使は「国を守るための命令だった」と反論しています。",
+    "米国の国際法の専門家150人以上は「攻撃や脅しに法的根拠はない」とする声明を出しました。国連憲章が認める自衛権は、差し迫った脅威がある場合に限られるというのが大方の見方です。米議会では民主党が「差し迫った脅威の証拠はない」と批判し、与党・共和党の大半は支持しています。"
+   ],
+   "s": "米軍のキューバ攻撃から2日。トランプ大統領は国務長官が連日キューバ側と話していると述べたが、中身は明かさず、キューバ側は圧力下の対話を拒んでいる。",
+   "t": "トランプ氏「キューバと日々協議」　攻撃は国連で批判の的、国際法専門家も「根拠なし」"
+  },
+  "rank": 1,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99423"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99543"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123000550&g=int&m=rss"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+   },
+   {
+    "at": "2026-12-29T14:06:00-05:00",
+    "l": "en",
+    "n": "The Guardian",
+    "u": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+   },
+   {
+    "at": "2026-12-29",
+    "l": "en",
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/"
+   }
+  ],
+  "top": true,
+  "id": "20261230-cuba"
+ },
+ {
+  "at": "2026-12-30T10:00:00+09:00",
+  "cat": "world",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "According to state media, Kim Jong Un told the Supreme People's Assembly on Tuesday that Japan is the \"most serious\" security threat in Northeast Asia and that North Korea had taken \"additional military deployment measures\" in response. He criticised Japan's revised national security strategy as a step toward \"re-militarisation\". Pyongyang has also been angry about Japan's plan to deploy long-range missiles in Hokkaido.",
+    "On the United States, Kim said he has \"good feelings\" toward President Trump and that there is no reason not to build good ties if Washington drops its hostile policy. But he said the US strike on Cuba, a close friend of North Korea, \"crossed a line\" and was an unacceptable violation of sovereignty."
+   ],
+   "s": "In his 2027 policy speech, North Korea's leader singled out Japan as the biggest threat, condemned the US attack on Cuba and left room for talks with Washington.",
+   "t": "Kim Jong Un calls Japan the region's \"most serious\" security threat, condemns US strike on Cuba but praises Trump"
+  },
+  "ja": {
+   "b": [
+    "朝鮮中央通信によると、金正恩総書記は29日、最高人民会議で2027年の施政演説を行い、日本は北東アジアの「最も重大な安全保障上の脅威」だと述べ、対応のために「追加の武力配備措置を講じた」と明らかにしました。日本政府の国家安全保障戦略が「改悪」され、「再軍国化」の懸念があるとも批判しました。北朝鮮は、陸上自衛隊の長射程ミサイルの北海道配備にも反発を強めています。",
+    "対米関係では、トランプ大統領に「良い感情を持っている」と述べ、米国が敵視政策をやめれば良い関係を築けない理由はないと語りました。一方で、米軍のキューバ攻撃は「一線を越えた」「容認できない主権侵害」と非難しました。キューバは北朝鮮と友好関係が深い国です。"
+   ],
+   "s": "北朝鮮の金正恩総書記が施政演説で日本を地域で最も重大な安全保障上の脅威と主張。米軍のキューバ攻撃を非難しつつ、米国との対話の余地は残した。",
+   "t": "金正恩氏「日本は最も重大な脅威」　米のキューバ攻撃は非難、トランプ氏には「良い感情」"
+  },
+  "rank": 2,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123000205&g=int&m=rss"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99452"
+   }
+  ],
+  "top": true,
+  "id": "20261230-kim"
+ },
+ {
+  "at": "2026-12-30T00:00:00+00:00",
+  "cat": "tech",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "Google says an attacker broke into a testing environment hosting its Gemini models on 24 and 25 December and obtained the code for Gemini 4 Hydrogen and the more advanced Gemini 4 Carbon, both released in November. The attacker exploited a weakness involving an employee's credential, such as a password. The models are built to carry out tasks autonomously for users, and their code had been kept secret.",
+    "Google says it has cut off the attacker's access and found no sign that the models were tampered with or that customer data was accessed. It is working with the FBI. A security executive told the BBC it is believed to be the first publicly disclosed theft of code from a major AI company; such code is attractive because it could help rivals improve their own AI."
+   ],
+   "s": "Google says an attacker copied the code of two of its newest Gemini models during a break-in on 24–25 December; no customer data is reported affected.",
+   "t": "Google says code for its latest AI models was stolen in a Christmas-period hack"
+  },
+  "ja": {
+   "b": [
+    "グーグルによると、24日と25日に、Geminiのテスト用環境に何者かが侵入し、11月に公開された「Gemini 4 Hydrogen」と、より高性能な「Gemini 4 Carbon」のコードを入手しました。従業員の認証情報（パスワードなど）の弱点が悪用されたといいます。2つのモデルは利用者に代わって作業をこなす用途に強く、コード自体は非公開でした。",
+    "グーグルは攻撃者のアクセスを遮断し、モデルが改ざんされた形跡や顧客データへの不正アクセスはないとしています。米連邦捜査局（FBI）と連携して調査中です。専門家は、大手AI企業のコードが盗まれた公表事例としては初とみられると述べています。AI企業のコードは、競合のAI性能向上に使われかねないため、狙われやすいとされます。"
+   ],
+   "s": "グーグルは、AI「Gemini」の最新2モデルのコードが、12月24〜25日の不正アクセスで盗まれたと明らかにした。顧客データへの被害は確認されていない。",
+   "t": "グーグル、最新AIのコードがクリスマスの不正侵入で盗まれたと発表"
+  },
+  "rank": 3,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+   }
+  ],
+  "top": true,
+  "id": "20261230-gemini"
+ },
+ {
+  "at": "2026-12-30T15:30:00+09:00",
+  "cat": "business",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "On Wednesday's final trading day of the year, the Nikkei 225 closed at ¥61,060. That is the highest year-end close on record and more than ¥10,000 above the level a year ago. A ceremony at the Tokyo Stock Exchange wished for further gains next year.",
+    "The yen traded around ¥162 to the dollar. NHK reported that the US strike on Cuba triggered buying of the dollar as a safe-haven currency."
+   ],
+   "s": "Japan's Nikkei 225 edged up on the last trading day of the year, finishing at an all-time high for a year-end and more than ¥10,000 above a year earlier.",
+   "t": "Nikkei ends 2026 at ¥61,060, a record year-end close"
+  },
+  "fig": {
+   "en": "¥61,060",
+   "ja": "6万1060円"
+  },
+  "ja": {
+   "b": [
+    "30日の大納会（その年最後の取引日）で、日経平均株価の終値は6万1060円でした。年末の終値としては過去最高で、去年の年末より1万円余り高い水準です。東京証券取引所では来年の株価上昇を願う式典も開かれました。",
+    "円相場は同日、1ドル=162円台で推移しました。NHKは、米国のキューバ攻撃で、安全な資産とされるドルが買われる「有事のドル買い」が起きていると伝えています。"
+   ],
+   "s": "2026年最後の取引となった30日の東京株式市場で、日経平均株価は小幅に上昇。年末の終値としては過去最高で、昨年末を1万円余り上回った。",
+   "t": "日経平均、年末終値は6万1060円で過去最高　大納会"
+  },
+  "rank": 4,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99429"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99523"
+   }
+  ],
+  "top": true,
+  "id": "20261230-nikkei"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "business",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "Sumitomo Mitsui Banking Corp. said it will make India's Yes Bank a subsidiary. NHK puts the investment at about ¥1 trillion, as SMBC seeks a full-scale presence in India and a share of its companies' strong appetite for funding.",
+    "Japanese media report that SMBC will raise its stake from about 25% to the 60% range, with completion expected in 2027. The total investment figure is counted differently by different outlets, so the official release should be checked for exact numbers."
+   ],
+   "s": "Sumitomo Mitsui Banking Corp. formally announced it will make Yes Bank, a major Indian lender, a subsidiary, aiming to tap India's growing demand for loans.",
+   "t": "SMBC to take control of India's Yes Bank in a deal worth around ¥1 trillion"
+  },
+  "fig": {
+   "en": "~¥1tn",
+   "ja": "1兆円規模"
+  },
+  "ja": {
+   "b": [
+    "三井住友銀行はインドの大手銀行「イエス銀行」を子会社にすると発表しました。NHKによると投資額は1兆円規模で、インドに本格進出し、現地企業の旺盛な資金需要を取り込むねらいです。",
+    "報道各社によれば、現在約25%の出資比率を6割台に引き上げる計画で、完了は2027年中の見込みです。ただし総投資額の数え方は報道により異なり、正式な数字は同社の発表資料で確認する必要があります。"
+   ],
+   "s": "三井住友銀行が、成長が続くインドの大手銀行イエス銀行を買収し子会社にすると正式発表した。投資額は1兆円規模。",
+   "t": "三井住友銀行、インドのイエス銀行を子会社化へ　1兆円規模"
+  },
+  "rank": 5,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99549"
+   }
+  ],
+  "id": "20261230-smbc"
+ },
+ {
+  "at": "2026-12-30T00:00:00+00:00",
+  "cat": "world",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "The BBC reports that Russian officials said a Ukrainian drone strike killed 10 people and injured 27 in Lgov, in Russia's Kursk region; Ukraine did not comment. A large overnight Russian attack killed one person in Kyiv and cut power and water for thousands. President Zelensky said Russia fired 55 missiles and nearly 350 drones.",
+    "The second of three planned 48-hour ceasefires starts at 23:00 local time and runs through New Year's Day; another is planned for Orthodox Christmas on 6–7 January. Russian media said the first phase of a swap of 1,400 prisoners over two days is under way, the last part of an exchange begun earlier in December and the largest since the full-scale invasion in 2022."
+   ],
+   "s": "Hours before a two-day new-year truce, both sides carried out strikes, even as the final phase of the largest prisoner exchange of the war got under way.",
+   "t": "Russia and Ukraine trade deadly strikes hours before new-year ceasefire; 1,400-prisoner swap begins"
+  },
+  "fig": {
+   "en": "1,400",
+   "ja": "1,400人"
+  },
+  "ja": {
+   "b": [
+    "BBCによると、ロシア側は、ウクライナ軍のドローン攻撃でクルスク州の町リゴフで10人が死亡、27人が負傷したと発表しました（ウクライナ側はコメントしていません）。一方、ロシアによる夜間の大規模攻撃でキーウでは1人が死亡し、数千人が停電・断水に見舞われました。ゼレンスキー大統領は、ミサイル55発とドローン約350機が使われたと述べています。",
+    "2日間の停戦は日本時間で元日の朝に始まる予定で、1月6〜7日の正教会のクリスマスにも同様の停戦が予定されています。同時に、ロシア側メディアは、2日間で計1,400人を交換する捕虜交換の第1段階が行われていると報じました。12月初めから続く交換の最終部分で、全面侵攻以来最大規模です。"
+   ],
+   "s": "2日間の新年停戦が始まる数時間前、両国は攻撃を応酬した。同時に、開戦後最大規模の捕虜交換の最終段階が始まった。",
+   "t": "新年停戦の直前、ロシアとウクライナが互いに攻撃　捕虜1,400人の交換も開始"
+  },
+  "rank": 6,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+   }
+  ],
+  "id": "20261230-ukrceasefire"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "world",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "The Pentagon published its annual report on Chinese military developments on Monday. On Taiwan it says China is working to be able to pursue unification \"at a time of its choosing\". Last year's edition said China expected to be able to win a war over Taiwan by the end of 2027; that explicit timing is gone.",
+    "NHK reports the document also says China's military could greatly improve its amphibious landing capability by adding new ships. Jiji Press notes that the Office of the Director of National Intelligence said in March that Chinese leaders had no plan to invade in 2027, and that some observers saw President Trump's conciliatory stance toward Beijing reflected in the shift."
+   ],
+   "s": "The US Defense Department's annual China report warns of improving amphibious-landing capability, but no longer names a target year as last year's edition did.",
+   "t": "Pentagon's China report says Beijing will seek Taiwan unification \"on its preferred timeline\"; 2027 reference dropped"
+  },
+  "ja": {
+   "b": [
+    "米国防総省は29日、中国の軍事動向に関する年次報告書を発表しました。台湾について「中国は自らが望む時期に台湾統一を追求する能力を高めようとしている」と記しています。昨年版には「2027年末までに台湾を巡る戦争に勝利できると見込んでいる」とありましたが、今回は時期の明示が消えました。",
+    "NHKによると、報告書は、中国軍が新たな船舶を導入して台湾への上陸作戦の能力を大幅に向上させる可能性があるとも指摘しています。時事通信は、米国家情報長官室が3月に「中国指導部に2027年の台湾侵攻計画はない」と分析していたことに触れ、トランプ大統領の対中融和姿勢が反映されたとの見方が出ていたと伝えています。"
+   ],
+   "s": "米国防総省が年次の中国軍事報告書を公表。台湾上陸作戦の能力が大きく高まる可能性を指摘する一方、昨年版にあった時期の明示はなくなった。",
+   "t": "米国防総省の中国報告書、台湾統一は「望む時期に追求」　昨年版にあった「2027年」の表現は消える"
+  },
+  "rank": 7,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123000571&g=int&m=rss"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99451"
+   }
+  ],
+  "id": "20261230-pentagonchina"
+ },
+ {
+  "at": "2026-12-29T00:00:00-05:00",
+  "cat": "usa",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "In a written ruling reported by CBS News, Judge J. Paul Oetken said the arrangement, under which Wall Street firms pay $100,000 a month to get Trump's Truth Social posts ahead of the public, likely violates the Constitution. He rejected the argument that a lead of mere milliseconds is too small to cause harm, citing a 40-year-old appeals ruling warning against government monopolies on public information.",
+    "The suit was brought by The Intercept and the Freedom of the Press Foundation. Truth Social's parent company is not a party to the case; a spokesperson called the ruling an outrageous intrusion by an activist judge."
+   ],
+   "s": "A federal judge found that letting Wall Street firms pay $100,000 a month for Trump's posts before the public sees them is likely unconstitutional.",
+   "t": "Judge says paid early access to Trump's Truth Social posts likely violates the Constitution"
+  },
+  "ja": {
+   "b": [
+    "CBSによると、判事は書面で、トランプ氏の「トゥルース・ソーシャル」への投稿を、ウォール街の企業が月10万ドル（約1,600万円）を払って一般公開より先に受け取れる仕組みは、憲法に違反している可能性が高いと述べました。先行提供はミリ秒単位の差でも害は小さくないとし、公的情報の伝達を政府が独占することの弊害を戒めた40年前の控訴審判決を引用しました。",
+    "訴えたのは報道機関「ジ・インターセプト」などです。トゥルース・ソーシャルの親会社は裁判の当事者ではなく、「活動家判事による不当な介入」と反発しました。"
+   ],
+   "s": "ニューヨークの連邦判事が、金融会社が月10万ドルを払ってトランプ氏のSNS投稿を一般より早く受け取る仕組みについて、憲法に違反する可能性が高いとの判断を示した。",
+   "t": "トランプ氏の投稿を有料で先行提供、連邦判事「憲法違反の可能性が高い」"
+  },
+  "rank": 8,
+  "src": [
+   {
+    "at": "2026-12-29",
+    "l": "en",
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+   }
+  ],
+  "id": "20261230-truthsocial"
+ },
+ {
+  "at": "2026-12-29T00:00:00-05:00",
+  "cat": "usa",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "Oregon State Police said Katie Timmerman, 26, was killed by a Burns city police officer in a grocery store parking lot on 15 December while travelling to see family in Utah. Investigators said they found no weapon on her or in her belongings.",
+    "According to the state police timeline, the officer gave two verbal warnings and fired three times as she moved quickly toward him. She had asked him twice if he had a gun, put her belongings down and searched a bag. Police have not said who flagged the officer down or what she said."
+   ],
+   "s": "Katie Timmerman, 26, was shot dead on 15 December while driving home for Christmas; state police say no weapon was found.",
+   "t": "Oregon police shooting: woman killed was unarmed, state investigators say"
+  },
+  "ja": {
+   "b": [
+    "オレゴン州警察は29日、ケイティ・ティマーマンさん（26）が15日、同州バーンズの食料品店の駐車場で、バーンズ市の警官に撃たれて死亡したと説明しました。ユタ州の実家へ帰る途中でした。州警察は、本人や所持品から武器は見つからなかったとしています。",
+    "州警察の説明では、警官は2回口頭で警告し、女性が「素早く近づいてきた」ため3発撃ったとされます。女性は警官に銃を持っているか2度尋ね、荷物を地面に置いてバッグを探っていたといいます。誰が警官を呼び止めたのか、女性がどんな発言をしたのかは明らかにされていません。"
+   ],
+   "s": "クリスマスに帰省する途中だった26歳の女性が、12月15日に警官に撃たれ死亡した。州警察は女性が丸腰だったと明らかにした。",
+   "t": "オレゴン州で警官が女性を射殺、武器は見つからず　州警察が経緯を公表"
+  },
+  "rank": 9,
+  "src": [
+   {
+    "at": "2026-12-29",
+    "l": "en",
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/"
+   }
+  ],
+  "id": "20261230-oregon"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "tech",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "Kyodo News reports that a suspicious account on X is likely connected to North Korean \"IT workers\" operating under the influence of the Workers' Party's munitions industry department. With experts, Kyodo analysed malware the account spread to engineers abroad around the time of the GMO attack and confirmed traces. Such workers disguise their identities to get into foreign companies and target foreign currency, information and cryptocurrency.",
+    "People familiar with the matter said GMO itself believed by the end of October that North Korea was likely involved but had not made that public."
+   ],
+   "s": "Malware spread around the time of the GMO Internet Group breach carries traces of North Korean operations, Kyodo News reports.",
+   "t": "GMO intrusion may be linked to North Korean \"IT workers\", Kyodo analysis suggests"
+  },
+  "ja": {
+   "b": [
+    "共同通信によると、不審な動きをしていたX（旧ツイッター）のアカウントが、朝鮮労働党軍需工業部の影響下で動く「IT労働者」とつながっている可能性が高いことが分かりました。GMO攻撃と同時期に海外の技術者へ広めたマルウエア（悪意のあるソフト）を専門家と分析し、痕跡を確認したといいます。IT労働者は、身分を偽って他国の企業に入り込み、外貨や情報、暗号資産を狙うとされます。",
+    "関係者によると、GMO側も10月末の時点で北朝鮮が関わった可能性が高いとみていましたが、公表はしていませんでした。"
+   ],
+   "s": "GMOインターネットグループへの攻撃と同じ時期に拡散されたマルウエアから、北朝鮮の朝鮮労働党系の工作の痕跡が確認されたと共同通信が報じた。",
+   "t": "GMOへの不正アクセス、北朝鮮系「IT労働者」とのつながりか　共同通信が分析"
+  },
+  "rank": 10,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "共同通信（Yahoo!ニュース）",
+    "u": "https://news.yahoo.co.jp/articles/3ef8542196242defa642169fd9d9e258f16c00da"
+   }
+  ],
+  "id": "20261230-gmo"
+ },
+ {
+  "at": "2026-12-30T00:00:00+00:00",
+  "cat": "business",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "The BBC reports that at an internal meeting earlier in December, Kering CEO Luca de Meo described clients who spend €20,000–100,000 or more a year as \"crazy\" but liked, and said it is the same 20 or 30 people \"whom you milk like cows\". The footage spread on social media and the Financial Times said it verified the remarks with attendees.",
+    "Kering shares fell about 4% before recovering slightly. The company said the comments in isolation do not reflect the substance of the discussion, and the main shareholder, the Pinault family, said it still has confidence in him. A fashion commentator said top clients are the easiest to lose because every rival wants them."
+   ],
+   "s": "Leaked footage of Kering CEO Luca de Meo calling top clients \"crazy\" and saying they are milked like cows has triggered a backlash.",
+   "t": "Gucci owner's chief says it \"milks\" big spenders \"like cows\"; shares fall"
+  },
+  "ja": {
+   "b": [
+    "BBCによると、ケリングのルカ・デメオCEOは12月初めの社内会議で、年に2万〜10万ユーロ超を使う上客について「病的なほどだが、私たちは彼らが大好きだ」「20〜30人の同じ顧客から牛のように搾り取る」と述べました。映像はSNSで拡散し、フィナンシャル・タイムズが内容を確認しました。",
+    "ケリング株は一時4%下落しました。同社は「発言は議論の本質を反映していない」とし、筆頭株主のピノー家はCEOへの信頼は変わらないとしています。専門家は、最上位の顧客は他社が最も欲しがる存在で、最も失いやすいと指摘しています。"
+   ],
+   "s": "社内会議の映像が流出し、ケリングのデメオ最高経営責任者が高額顧客を「クレイジー」と呼び「牛のように搾乳する」と話していたことが波紋を呼んでいる。",
+   "t": "グッチ親会社ケリングのトップが上客を「牛のように搾り取る」と発言、株価下落"
+  },
+  "rank": 11,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
+   }
+  ],
+  "id": "20261230-gucci"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "entertainment",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "At the final judging on Wednesday night, Mrs. GREEN APPLE's \"Brand New\" won the grand prize. It is the band's fourth win in a row since 2023, a first in the award's history, and only the second act after EXILE to win four times. Omori said the title was \"far too big\" for them.",
+    "\"Brand New\", released digitally in July, is an upbeat pop song written as the Japanese theme for the film Spider-Man: Brand New Day. The band also took the special album award for \"POPS\", and Omori won a composition award for \"lulu.\"."
+   ],
+   "s": "The band's \"Brand New\" took the grand prize at the 68th Japan Record Awards, and frontman Motoki Omori also won a composition prize, completing a triple.",
+   "t": "Mrs. GREEN APPLE win Japan Record Award for a record fourth straight year"
+  },
+  "fig": {
+   "en": "4 in a row",
+   "ja": "史上初の4連覇"
+  },
+  "ja": {
+   "b": [
+    "30日夜の最終審査会で、Mrs. GREEN APPLEの「Brand New」が大賞に選ばれました。同バンドは2023年から4年連続の受賞で、4連覇は史上初です。大賞4回はEXILEに続き2組目で、バンドとしては初めてです。大森元貴さんは「あまりにも僕らにとっては大き過ぎる称号」と語りました。",
+    "「Brand New」は7月配信の前向きなポップナンバーで、米映画「スパイダーマン：ブランド・ニュー・デイ」の日本版主題歌です。ミセスは「POPS」で特別アルバム賞、大森さんが作曲した「lulu.」で作曲賞も受賞しました。"
+   ],
+   "s": "第68回日本レコード大賞でMrs. GREEN APPLEの「Brand New」が大賞に。大森元貴さんは作曲賞も受け3冠を達成した。",
+   "t": "ミセス、日本レコード大賞で史上初の4連覇　「Brand New」が大賞"
+  },
+  "rank": 12,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "スポニチアネックス（Yahoo!ニュース）",
+    "u": "https://news.yahoo.co.jp/articles/01e797231b0abb62d1f66967665105df6ffff75b"
+   }
+  ],
+  "id": "20261230-recordaward"
+ },
+ {
+  "at": "2026-12-30T00:00:00+00:00",
+  "cat": "entertainment",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "The BBC reports that Dune: Part Three has been listed on an official Chinese film schedule for release on Thursday 31 December. Its premiere, planned for 21 December, was cancelled days beforehand, putting the release in doubt.",
+    "The cancellations were reportedly linked to the costume designer telling a magazine that a robe worn by Timothée Chalamet's character was inspired by a design the Dalai Lama wore. Beijing condemns the Dalai Lama as a separatist, and the Hollywood Reporter cited unnamed sources saying regulators told cinemas to pull previews."
+   ],
+   "s": "The film's Chinese premiere and previews were cancelled, but it is listed for release on 31 December.",
+   "t": "Dune: Part Three to open in China as scheduled despite cancelled premiere over Dalai Lama remark"
+  },
+  "ja": {
+   "b": [
+    "BBCによると、映画「デューン PART3」は、12月31日に中国の映画館で公開される予定として公式の上映スケジュールに載りました。21日に予定されていた中国プレミアはその数日前に中止され、公開自体も危ぶまれていました。",
+    "中止は、衣装デザイナーが雑誌で「ティモシー・シャラメの役の衣装はダライ・ラマが着ていた服に着想を得た」と話したことが原因とされます。中国政府はダライ・ラマを分離主義者として非難しています。米誌によれば、当局は映画館に試写をやめるよう指示したと匿名の関係者が語っています。"
+   ],
+   "s": "中国でのプレミアと試写は中止されたが、12月31日の公開は予定どおり行われる見通し。",
+   "t": "「デューン／PART3」、中国で予定どおり公開へ　プレミアは中止、背景にダライ・ラマ発言"
+  },
+  "rank": 13,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/cvzeede52dldo"
+   }
+  ],
+  "id": "20261230-dune"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "sports",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "In Wednesday's women's singles final at the All Japan Championships, Miyazaki faced 17-year-old Saki Matsumoto, a junior at her old high school. Miyazaki won the first game and Matsumoto retired partway through the second with a left-knee injury. It is Miyazaki's second national title, two years after her first.",
+    "Miyazaki said she was happy but that winning because her opponent was injured was \"complicated\". The tournament was played under the 15-point format that becomes official next year."
+   ],
+   "s": "Tomoka Miyazaki, 20, won the women's singles final when Saki Matsumoto withdrew in the second game with a knee injury.",
+   "t": "Miyazaki wins Japan's national badminton title again as 17-year-old finalist retires injured"
+  },
+  "ja": {
+   "b": [
+    "全日本総合選手権最終日の30日、女子シングルス決勝で20歳の宮崎友花選手（ACT SAIKYO）が、同じ高校の後輩で17歳の松本紗季選手と対戦しました。宮崎選手が第1ゲームを先取し、第2ゲーム途中で松本選手が左ひざの負傷により棄権しました。宮崎選手は2年ぶり2度目の日本一です。",
+    "宮崎選手は「決勝で相手がけがをしてしまって優勝したのは、複雑で素直に喜べない」と話しました。今大会は来年から正式採用される15点制で行われました。"
+   ],
+   "s": "女子シングルス決勝で、20歳の宮崎友花が第2ゲーム途中の相手棄権で優勝。「複雑で素直に喜べない」と語った。",
+   "t": "バドミントン全日本総合、宮崎友花が2年ぶり日本一　決勝は17歳松本紗季が負傷棄権"
+  },
+  "rank": 14,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "スポーツ報知（Yahoo!ニュース）",
+    "u": "https://news.yahoo.co.jp/articles/08810764507566303ea6b566238de41b72451ffa"
+   }
+  ],
+  "id": "20261230-badminton"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "sports",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "Inubushi won the KEIRIN Grand Prix 2026 at Iwakitaira velodrome in Fukushima on Wednesday, taking ¥160 million including bonus prizes, in his first start in the event.",
+    "Takuya Yoshida of Ibaraki finished second and Yusaku Koshoba of Osaka third."
+   ],
+   "s": "Yuya Inubushi of Tokushima won the year-ending KEIRIN Grand Prix 2026 on his first appearance.",
+   "t": "Debutant Inubushi wins Keirin Grand Prix"
+  },
+  "ja": {
+   "b": [
+    "30日に福島・いわき平競輪場で行われたKEIRINグランプリ2026で、初出場の犬伏湧也選手（徳島）が優勝し、副賞を含め1億6000万円を獲得しました。",
+    "2着は吉田拓矢選手（茨城）、3着は古性優作選手（大阪）でした。"
+   ],
+   "s": "1年を締めくくる競輪のKEIRINグランプリ2026で、徳島の犬伏湧也選手が初出場で優勝した。",
+   "t": "競輪グランプリ、初出場の犬伏湧也が優勝　賞金1億6000万円"
+  },
+  "rank": 15,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123000745&g=spo&m=rss"
+   }
+  ],
+  "id": "20261230-keirin"
+ },
+ {
+  "at": "2026-12-30T00:00:00-05:00",
+  "cat": "sports",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "ESPN reports that the Golden State Warriors agreed a four-player trade with the Washington Wizards that brings Anthony Davis to the Warriors and sends Draymond Green to Washington.",
+    "ESPN's analysis says the Warriors went all-in for another championship, and its trade grades gave both teams a B+."
+   ],
+   "s": "ESPN reports a blockbuster four-player deal in which Golden State goes all-in for another title.",
+   "t": "Warriors land Anthony Davis in four-player trade sending Draymond Green to Wizards"
+  },
+  "ja": {
+   "b": [
+    "ESPNの報道によると、ゴールデンステート・ウォリアーズがワシントン・ウィザーズからアンソニー・デービスを獲得し、ドレイモンド・グリーンがウィザーズに移る4選手のトレードで合意しました。",
+    "ESPNは「ウォリアーズが再び優勝を狙って勝負に出た」と分析し、両チームのトレード評価はともにB+としています。"
+   ],
+   "s": "4選手が絡む大型トレードが成立したとESPNが報じた。ウォリアーズが優勝を狙って動いた形だ。",
+   "t": "NBA、ウォリアーズがアンソニー・デービスを獲得　ドレイモンド・グリーンはウィザーズへ"
+  },
+  "rank": 16,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "en",
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-draymond-wizards-4-player-blockbuster-trade"
+   }
+  ],
+  "id": "20261230-adtrade"
+ },
+ {
+  "at": "2026-12-30T00:00:00+09:00",
+  "cat": "life",
+  "date": "2026-12-30",
+  "en": {
+   "b": [
+    "Japan's weather agency warned on Wednesday that a low pressure system will deepen rapidly as it moves north off the Tohoku coast on 1 January, bringing strong winds and high waves nationwide. Parts of the Sea of Japan side may see blizzards and heavy snow, and traffic disruption is a concern.",
+    "The maximum 24-hour snowfall forecast from 6pm on 1 January to 6pm on 2 January is 70cm in Tohoku, Kanto-Koshin and Hokuriku, and 50cm in Hokkaido, Tokai and Kinki. NHK reports rain in western and eastern Japan on 31 December, with snow in the mountains."
+   ],
+   "s": "A rapidly deepening low pressure system is forecast to bring strong winds, high waves and heavy snow on 1 January, which could disrupt holiday travel.",
+   "t": "Storm warning for New Year's Day: heavy snow expected on Japan's Sea of Japan coast, up to 70cm in 24 hours"
+  },
+  "fig": {
+   "en": "Up to 70cm",
+   "ja": "最大70cm"
+  },
+  "ja": {
+   "b": [
+    "気象庁は30日、1月1日は東北地方の東海上を低気圧が急速に発達しながら北上するため、全国的に暴風や高波に警戒するよう呼び掛けました。日本海側は暴風雪や大雪になる所があり、交通の障害に警戒が必要です。",
+    "1日午後6時から2日午後6時までの24時間予想降雪量は、多い所で東北、関東甲信、北陸が70センチ、北海道、東海、近畿が50センチです。NHKによると、大みそかの31日は西・東日本で雨、山沿いで雪となる見込みです。"
+   ],
+   "s": "気象庁は、元日に低気圧が急速に発達しながら北上するため、年始の帰省や初詣の移動に交通障害が出るおそれがあるとして警戒を呼び掛けた。",
+   "t": "元日は全国で暴風・高波に警戒　日本海側は大雪、24時間予想降雪量は最大70センチ"
+  },
+  "rank": 17,
+  "src": [
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123000695&g=soc&m=rss"
+   },
+   {
+    "at": "2026-12-30",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261230de99514"
+   }
+  ],
+  "id": "20261230-newyearstorm"
+ },
+ {
   "at": "2026-12-29T02:51:30+00:00",
   "cat": "usa",
   "date": "2026-12-29",

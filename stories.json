@@ -1,5 +1,534 @@
 [
  {
+  "at": "2026-12-31T12:33:17+00:00",
+  "cat": "world",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "According to the New York Times, Axios and others, Trump met Defense Secretary Pete Hegseth, Gen. Dan Caine and other national security officials at Mar-a-Lago on Wednesday to discuss whether to resume major combat operations against Iran. US officials said no final decision had been made. The reports point to frustration over stalled talks to end the war and over Iranian attacks on ships in and around the Strait of Hormuz, the narrow waterway that carries much of the Gulf's oil.",
+    "Iran's foreign minister, Abbas Araghchi, told a news conference that the country's \"powerful armed forces are locked and loaded to confront any new aggression.\" Oil rose more than 6% on the reports: Brent crude traded at $89.46 a barrel on Thursday morning and US West Texas Intermediate at $81.12.",
+    "The war began in February 2026, when the US and Israel attacked Iran and killed Supreme Leader Ayatollah Ali Khamenei. A preliminary deal in June to end the fighting and reopen the strait collapsed within weeks. After meeting Israel's new prime minister last week, Trump said there was \"no immediate plan\" for new strikes, which shows how often the position has shifted."
+   ],
+   "s": "US outlets report that President Trump met advisers on possible new strikes on Iran. No final decision has been made; Iran says it is ready to respond, and oil prices jumped.",
+   "t": "US media: Trump weighs resuming major strikes on Iran; Tehran says it is \"locked and loaded\""
+  },
+  "fig": {
+   "en": "Oil +6%",
+   "ja": "原油+6%"
+  },
+  "ja": {
+   "b": [
+    "ニューヨーク・タイムズやアクシオスなどの米報道によると、トランプ氏は12月30日、フロリダの別荘マール・ア・ラーゴでヘグセス国防長官や軍トップのケイン統合参謀本部議長らと会い、イランへの大規模な軍事作戦を再開するかどうかを話し合いました。米政府関係者の話として、最終的な決定はまだ下していないとされています。背景には、戦争を終わらせる交渉が進まないことや、ホルムズ海峡（中東の原油輸送の要所）周辺でイランによる船への攻撃が増えていることへの不満があると伝えられています。",
+    "イランのアラグチ外相は記者会見で「新たな攻撃には、強力な軍が応じる準備ができている」と述べました。報道を受けて原油価格は6%以上上がり、31日朝の北海ブレント原油は1バレル89.46ドル、米WTI原油は81.12ドルをつけました。",
+    "この戦争は、2026年2月に米国とイスラエルがイランを攻撃し、最高指導者ハメネイ師が死亡したことで始まりました。6月には停戦と海峡再開に向けた暫定合意ができましたが、数週間で崩れました。トランプ氏は先週、イスラエルの新首相との会談後に「当面は攻撃の計画はない」と話しており、方針が揺れていることがうかがえます。"
+   ],
+   "s": "米メディアは、トランプ大統領が側近とイランへの再攻撃を協議したと伝えました。最終決定はなく、イラン側は反撃の用意があると表明し、原油価格は急上昇しました。",
+   "t": "トランプ氏、イランへの大規模攻撃の再開を検討と米報道　イラン「準備できている」"
+  },
+  "rank": 1,
+  "src": [
+   {
+    "at": "2026-12-31T12:33:17+00:00",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.com/news/articles/c6zjjnpp0nmko"
+   },
+   {
+    "at": "2026-12-31T19:01:54+09:00",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261231de99756"
+   },
+   {
+    "at": "2026-12-31T19:03:00+09:00",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123100329&g=int"
+   }
+  ],
+  "top": true,
+  "id": "20261231-iran"
+ },
+ {
+  "at": "2026-12-31T13:29:33+00:00",
+  "cat": "world",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "A large avalanche struck GG Sheikh village in the Gurez valley of Indian-administered Kashmir and buried a number of homes. The BBC reported at least 31 dead and 25 missing, while NHK later put the toll at 28 dead and 60 unaccounted for. Figures differ by outlet and time of report, and the region's chief minister, Omar Abdullah, said early indications suggested the toll could reach around 60.",
+    "Roads are blocked, communications are poor and helicopters cannot land in the heavy snow, so police teams are trying to reach the village on foot. One child has been rescued alive. Officials fear rotor gusts could set off more avalanches. The village had already been cut off by snow for about a week, a local official told Reuters.",
+    "Prime Minister Narendra Modi expressed condolences and announced financial help for victims' families. Army and national disaster response teams are involved, but it is unclear when the avalanche struck and the full scale of the disaster is not yet known."
+   ],
+   "s": "A massive avalanche hit a remote mountain village in Kashmir. Roughly 30 people are reported dead and dozens missing, and heavy snow is hampering rescue work.",
+   "t": "Avalanche buries village in Indian-administered Kashmir, dozens dead or missing"
+  },
+  "ja": {
+   "b": [
+    "インドが統治するカシミール地方のグレズ谷の村で、大規模な雪崩が起き、複数の家が埋まりました。BBCは少なくとも31人が死亡し25人が不明と伝え、NHKは後の報道で28人が死亡、60人の行方が分からないとしています。数字は報道の時刻や機関によって異なり、地元の州首相は被害が約60人に達する可能性に言及しました。",
+    "現地は大雪で道路がふさがれ、通信も悪く、ヘリコプターも着陸できません。警察は徒歩で村へ向かっており、子ども1人が生きて救出されました。ヘリの風で周囲の斜面の雪が再び崩れる恐れもあります。村は雪崩の前から約1週間、雪で孤立していたといいます。",
+    "モディ首相は哀悼の意を示し、遺族への金銭的支援を発表しました。軍や国家災害対応部隊が救助にあたっていますが、雪崩がいつ起きたかもはっきりせず、被害の全体像はまだ分かっていません。"
+   ],
+   "s": "インド北部カシミール地方の山あいの村を雪崩が襲い、30人前後が死亡、数十人が行方不明と報じられています。大雪で救助は難航しています。",
+   "t": "インド統治下カシミールで大規模な雪崩　集落が埋まり多数が死亡・不明"
+  },
+  "rank": 2,
+  "src": [
+   {
+    "at": "2026-12-31T13:29:33+00:00",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.com/news/articles/cwlyy8dexke3o"
+   },
+   {
+    "at": "2026-12-31T22:54:24+09:00",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261231de99786"
+   }
+  ],
+  "top": true,
+  "id": "20261231-kashmir"
+ },
+ {
+  "at": "2026-12-31T20:11:09+09:00",
+  "cat": "life",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "The Japan Meteorological Agency and the transport ministry urged caution about serious transport disruption: from New Year's Day, heavy snow is expected along the Sea of Japan side from northern to western Japan, with very strong winds causing blizzards in places. According to the weather site tenki.jp, Hokkaido and Tohoku may see blizzards and Hokuriku to Kyushu may see gales on January 1–2, with warning-level snow possible from Hokkaido to Hokuriku. Warning-level snow may continue after the 3rd.",
+    "The same forecast gives maximum winds of 25 meters per second in Hokkaido and 23 in Tohoku, Kanto-Koshin, Hokuriku and Tokai, with gusts up to 35. Expected 24-hour snowfall to 6 p.m. on January 1 is up to 50 cm in Kanto-Koshin and Tokai and 40 cm in Hokkaido, Hokuriku and Kinki.",
+    "JR West said it will cancel some express trains on January 1. The Super Hakuto and Oki will be partly suspended, the Super Matsukaze will be fully suspended on some runs, and parts of the San'in, Inbi and Kosei lines will also be cancelled in advance. People travelling home or visiting shrines should check the latest service information and take care about falls and getting stranded on snowy roads."
+   ],
+   "s": "A strong winter pressure pattern will bring heavy snow and gales mainly to Japan's Sea of Japan coast from January 1. Authorities warn of major transport disruption, and JR West is cancelling some trains ahead of time.",
+   "t": "Heavy snow and blizzards forecast from New Year's Day; JR West cancels some express trains in advance"
+  },
+  "ja": {
+   "b": [
+    "気象庁と国土交通省は、元日から北日本～西日本の日本海側で大雪となり、非常に強い風で猛吹雪になる所もあるとして、交通機関への大きな影響を警戒するよう呼びかけました。tenki.jpによると、1日から2日は北海道や東北で猛ふぶき、北陸から九州で暴風となる恐れがあり、北海道から北陸では警報級の大雪になる所があります。3日以降もしばらく警報級の大雪の恐れがあります。",
+    "同サイトの予想では、1日に想定される最大風速は北海道で25メートル、東北や関東甲信、北陸、東海などで23メートルで、最大瞬間風速は35メートルです。1日18時までの24時間降雪量は、関東甲信と東海で50センチ、北海道・北陸・近畿で40センチなどとされています。",
+    "JR西日本は、1日に日本海側を中心に一部の特急を運休すると発表しました。スーパーはくととおきは一部区間、スーパーまつかぜは一部で全区間を取りやめ、山陰線、因美線、湖西線の一部も計画運休します。帰省や初詣で移動する人は、最新の運行情報を確認し、雪道での転倒や立ち往生にも注意が必要です。"
+   ],
+   "s": "強い冬型の気圧配置で、1月1日から日本海側を中心に大雪と暴風になる見込みです。交通への大きな影響が心配され、JR西日本は1日の一部列車を前もって運休にします。",
+   "t": "元日から大雪・猛吹雪の恐れ　JR西日本は一部特急を計画運休"
+  },
+  "rank": 3,
+  "src": [
+   {
+    "at": "2026-12-31T20:11:09+09:00",
+    "l": "ja",
+    "n": "NHK",
+    "u": "https://news.web.nhk/newsweb/na/nd-20261231de99563"
+   },
+   {
+    "at": "2026-12-31T11:10:02+09:00",
+    "l": "ja",
+    "n": "Yahoo!ニュース（tenki.jp）",
+    "u": "https://news.yahoo.co.jp/articles/121e59d6cab7d3832e30898a5ec6a13529b4f860"
+   },
+   {
+    "at": "2026-12-31T12:37:11+09:00",
+    "l": "ja",
+    "n": "Yahoo!ニュース（共同通信）",
+    "u": "https://news.yahoo.co.jp/articles/6cdb9df05b664cb9b9fc97187913912d73c6d42d"
+   }
+  ],
+  "top": true,
+  "id": "20261231-snow"
+ },
+ {
+  "at": "2026-12-31T07:20:23+00:00",
+  "cat": "business",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "The White House said President Trump signed legislation on Wednesday to keep Chinese cars out of the US market. The Connected Vehicle Security Act, backed by both parties, passed Congress on December 17. It bans the import, manufacture and sale of Chinese vehicles and related technology until at least 2042, and the Commerce Department can extend the ban indefinitely. A ban on Chinese heavy-duty trucks and buses is extended to 2032. It also covers vehicles from North Korea, Iran and Russia, though China's car industry is by far the largest affected.",
+    "Lawmakers cited national security and jobs. Existing high tariffs had already effectively kept Chinese cars out of the US market. The BBC called it one of the most significant motor-industry actions by Washington in decades.",
+    "On Thursday, Chinese foreign ministry spokesperson Mao Ning said the US had \"violated the laws of a market economy, overstretched the concept of national security, and politicised and weaponised economic and trade issues,\" and that China firmly opposes the move. Because Trump and Xi Jinping have both voiced cooperation in recent months, the step risks raising tensions. Separately, Trump signed a proclamation putting tariffs on refined copper imports: 15% from January 1, rising to 30% a year later."
+   ],
+   "s": "A US law now bars the import, manufacture and sale of Chinese-made vehicles, and Beijing has objected strongly. Tariffs on copper were also announced the same day.",
+   "t": "Trump signs law banning Chinese cars from the US market until at least 2042"
+  },
+  "fig": {
+   "en": "to 2042",
+   "ja": "2042年まで"
+  },
+  "ja": {
+   "b": [
+    "ホワイトハウスによると、トランプ大統領は12月30日、中国車を米国市場から締め出す法律に署名しました。「コネクテッド・ビークル・セキュリティ法」で、与野党の支持を得て12月17日に議会を通過していました。中国車と関連技術の輸入・製造・販売を禁じ、期間は少なくとも2042年までで、商務省が無期限に延ばすこともできます。大型トラックやバスへの禁止は2032年まで延びます。北朝鮮、イラン、ロシアの車にも適用されますが、実質的な対象は中国です。",
+    "議員は国家安全保障や雇用への懸念を理由に挙げています。ただし、すでに高い関税で中国車は事実上、米国市場に入れていませんでした。BBCは、米国の自動車政策としては数十年ぶりの大きな措置だと伝えています。",
+    "中国外務省の毛寧報道官は31日、「市場経済の法則に反し、国家安全保障の概念を拡大解釈し、経済問題を政治化している」と述べ、強い不満を示しました。習近平国家主席とトランプ氏はここ数カ月、協力の姿勢を示してきたため、両国の緊張が高まる可能性があります。また同日、トランプ氏は精錬銅への関税も決め、1月1日から15%、1年後に30%になります。"
+   ],
+   "s": "米国で中国製の車の輸入・製造・販売を禁じる法律が成立しました。中国は強く反発しています。同じ日には銅への関税も決まりました。",
+   "t": "トランプ氏、中国車の販売を禁じる法律に署名　少なくとも2042年まで"
+  },
+  "rank": 4,
+  "src": [
+   {
+    "at": "2026-12-31T07:20:23+00:00",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.com/news/articles/cr622xg3x9z9o"
+   },
+   {
+    "at": "2026-12-31T17:22:00+09:00",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123100332&g=int"
+   }
+  ],
+  "top": true,
+  "id": "20261231-carban"
+ },
+ {
+  "at": "2026-12-31T19:03:00+09:00",
+  "cat": "world",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "Catherine Pollard becomes interim UN secretary-general on January 1. The race to pick the next chief has stalled, so Guterres will be the first secretary-general in the UN's 81-year history to leave without a formal successor in place. Pollard joined the UN in 1989 and has worked on finance and personnel; she becomes the first woman to head the organization, though only on an interim basis. Her term is two months.",
+    "The UN Charter does not spell out an interim secretary-general's powers, and neither does the General Assembly resolution that appointed her. The Assembly president, citing the legal office, says the interim holder carries out the secretary-general's duties. It is still unclear how far she can go in mediating conflicts, pushing major reform or making senior appointments.",
+    "The formal selection continues into January. Seven candidates remain, but the two women with the most support each face strong opposition from a permanent member of the Security Council. Five of the ten non-permanent council seats change hands in January, and the US ambassador to the UN leaves at the end of the year. Some diplomats suggest her term could be extended repeatedly, and there is concern that a long gap at the top could weaken the UN while it faces conflicts and a budget crisis."
+   ],
+   "s": "Antonio Guterres leaves office without a formal successor. Catherine Pollard, the first woman to lead the UN, takes over for an interim two-month term.",
+   "t": "UN gets an interim secretary-general on January 1 as no successor is chosen"
+  },
+  "fig": {
+   "en": "2 months",
+   "ja": "暫定2カ月"
+  },
+  "ja": {
+   "b": [
+    "国連のキャサリン・ポラード氏が1月1日、暫定の事務総長に就任します。次の事務総長の選出が難航し、グテレス氏は81年の国連の歴史で初めて、正式な後任が決まらないまま退任することになりました。ポラード氏は1989年に国連に入り、財務や人事を担当してきたベテランで、暫定ながら女性として初めて国連のトップに立ちます。任期は2カ月です。",
+    "暫定総長の権限は国連憲章に具体的に書かれておらず、ポラード氏を任命した総会決議にも明記がありません。総会議長は法務局の助言をもとに「総長の職務を担う」と説明しますが、紛争の仲介や大規模な改革、高官人事をどこまで進められるかは見えていません。",
+    "正式な選出手続きは1月以降も続きます。候補は7人が残っていますが、支持の多い女性候補2人はそれぞれ安全保障理事会の常任理事国から強い反対を受けています。1月には非常任理事国10カ国のうち5カ国が入れ替わり、米国の国連大使も年末で退任します。国連外交筋の一部は、暫定の任期が延長を重ねるとの見方を示しており、紛争と財政難が続く中で組織の弱体化が心配されています。"
+   ],
+   "s": "グテレス事務総長が、正式な後任が決まらないまま退任します。史上初の女性トップとなるポラード氏が、任期2カ月の暫定で就任します。",
+   "t": "国連の暫定事務総長が1日に就任　後任が決まらないまま異例の越年"
+  },
+  "rank": 5,
+  "src": [
+   {
+    "at": "2026-12-31T19:03:00+09:00",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123100323&g=int"
+   }
+  ],
+  "id": "20261231-un"
+ },
+ {
+  "at": "2026-12-31T02:19:56+00:00",
+  "cat": "usa",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "The Rose Parade in Pasadena, east of Los Angeles, is known for its flower-covered floats and marching bands from across the country. Organizers told the BBC it will be moved to a later date because the storm, which has brought relentless rain and strong winds, is forecast to go on for days. The BBC described the postponement as a first in the parade's history.",
+    "The storm has already caused evacuations and water rescues, the collapse of a beach pier and the cancellation of other large New Year's celebrations in the state. Thousands of spectators line the streets each year, many camping out on the pavement the night before, so the decision was made with safety in mind.",
+    "The BBC also reported six deaths during a storm on the US East Coast. Concern remains about further damage on the West Coast over the holiday, and no new date for the parade has been announced yet."
+   ],
+   "s": "A powerful storm hitting the US West Coast has led to the postponement of the New Year's Day Rose Parade. Organizers say it will be held on a later date.",
+   "t": "California's relentless storm forces Rose Parade to be postponed for the first time ever"
+  },
+  "ja": {
+   "b": [
+    "ロサンゼルス東隣のパサデナで元日に開かれるローズパレードは、花で飾った山車と全国から集まる吹奏楽団で知られます。BBCによると、主催者は、嵐が数日続く見通しのため、パレードを後の日に移すと説明しました。BBCは史上初の延期と伝えています。",
+    "州内では強い雨と風が続き、避難や水難救助が出たほか、海岸の桟橋が崩れ、ほかの大規模な新年行事も中止になりました。パレードでは毎年、多くの人が前夜から歩道で場所取りをしていますが、今年は安全面から日程を動かす判断になりました。",
+    "米東海岸でも嵐で6人が亡くなったとBBCは伝えています。西海岸でも新年にかけて被害の拡大が心配されており、新たな開催日は今のところ示されていません。"
+   ],
+   "s": "米西海岸を襲う強い嵐のため、元日恒例のローズパレードが延期されます。主催者は後日に開くとしています。",
+   "t": "カリフォルニアの記録的な嵐で、ローズパレードが史上初の延期"
+  },
+  "rank": 6,
+  "src": [
+   {
+    "at": "2026-12-31T02:19:56+00:00",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.com/news/articles/cm2kkvd35dldo"
+   }
+  ],
+  "top": true,
+  "id": "20261231-rose"
+ },
+ {
+  "at": "2026-12-30T19:44:46+00:00",
+  "cat": "usa",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "The New Mexico Survivors' Truth Commission issued its final report on Wednesday. It concluded that Epstein sexually abused and trafficked women and girls at Zorro Ranch in Stanley over several decades. It is the first state-level legislative commission of its kind in the US, and it reviewed tens of thousands of documents, court transcripts, emails and flight logs.",
+    "The report said Epstein used wealth and connections to avoid scrutiny, even after his 2008 conviction for procuring a minor for prostitution, and that many people around him chose not to recognize his conduct as abuse. Unlike his cases in New York, Palm Beach and the Virgin Islands, the New Mexico crimes were never investigated or prosecuted. CBS notes that ranch workers said in depositions they did not see anyone who appeared underage or in trouble. The commission acknowledged it lacked time to build a fuller record.",
+    "The chair, state Rep. Andrea Romero, said the panel aimed to \"tell the full truth about what happened at the Zorro Ranch,\" something she said the federal government has not done."
+   ],
+   "s": "A commission created by the state legislature found that the late Jeffrey Epstein sexually abused and trafficked women and girls at his New Mexico ranch for decades. It says the state never investigated or prosecuted those crimes.",
+   "t": "New Mexico commission concludes Epstein abused and trafficked women and girls at his ranch"
+  },
+  "ja": {
+   "b": [
+    "ニューメキシコ州の「被害者真相委員会」は12月30日に最終報告書を公表しました。報告書は、エプスタイン氏がスタンリーにあるゾロ牧場で、数十年にわたり女性や少女を性的に虐待し、人身取引をしたと結論づけています。同種の州レベルの議会委員会は米国で初めてで、数万点の文書や法廷記録、メール、飛行記録を調べました。",
+    "報告書は、エプスタイン氏が富や人脈を使って追及を逃れ、2008年に未成年への売春あっせんで有罪になった後も、周囲の多くが虐待だと認めようとしなかったと述べました。ニューヨークやフロリダなどの事件に比べ、州内の罪は一度も捜査・起訴されていません。一方、牧場の従業員は証言で、未成年や助けが必要な様子の人は見ていないと話していたとCBSは伝えています。委員会は、記録を十分に整える時間がなかったとも認めました。",
+    "委員長のアンドレア・ロメロ州議員は「連邦政府が果たしていない、牧場で何が起きたかの全体像を語る」ことを目指したと説明しています。"
+   ],
+   "s": "州議会が設けた委員会は、故エプスタイン氏がニューメキシコ州の牧場で長年、女性や少女を虐待したと認定しました。州では捜査も起訴もされなかったと指摘しています。",
+   "t": "ニューメキシコ州の委員会、エプスタイン氏の牧場で性的虐待・人身取引があったと結論"
+  },
+  "rank": 7,
+  "src": [
+   {
+    "at": "2026-12-30T19:44:46+00:00",
+    "l": "en",
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
+   }
+  ],
+  "id": "20261231-epstein"
+ },
+ {
+  "at": "2026-12-31T06:53:45+00:00",
+  "cat": "usa",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "President Trump issued an executive order on Wednesday banning money transfers to Somalia from or through the United States, or from a US person anywhere. The order says it aims to protect national security and stop money leaking to terrorists, and it specifically names al-Shabaab, a US-designated terrorist group.",
+    "CBS reports that prosecutors in Minnesota said last winter there was no evidence that major fraud schemes there were tied to terror groups. Remittances help relatives pay for food, medicine and schooling. The Minnesota chapter of the Council on American-Islamic Relations called the move \"collective punishment\" and urged new members of Congress to stop it.",
+    "Separately, earlier this month the administration announced a policy to detain and deport thousands of Somali refugees who were legally admitted; a federal judge has blocked it."
+   ],
+   "s": "Citing counterterrorism, President Trump has barred money transfers from the US to Somalia. Advocates fear a humanitarian crisis as families lose a key source of support.",
+   "t": "Trump orders ban on US money transfers to Somalia"
+  },
+  "ja": {
+   "b": [
+    "トランプ大統領は12月30日、米国内から、または米国人からソマリアへの送金を禁じる大統領令を出しました。命令は、国家安全保障を守り、テロ組織への資金流出を止めるためとし、米国がテロ組織に指定するアルシャバブを名指ししています。",
+    "CBSによると、ミネソタ州の検察は昨冬、同州で起きた大規模な詐欺事件がテロ組織と結びついた証拠はないと述べていました。送金は、ソマリアの家族の食費や医療費、学費に使われています。イスラム系団体CAIRのミネソタ支部は、これを「集団的な罰」だと批判し、新議会に禁止を止めるよう求めました。",
+    "今月はこれとは別に、政権が合法的に受け入れたソマリア難民数千人の拘束・送還を目指す政策を発表しましたが、連邦判事が実施を止めています。"
+   ],
+   "s": "テロ対策を理由に、米国からソマリアへの送金が禁止されました。支援団体は、家族への仕送りが止まる人道危機を懸念しています。",
+   "t": "トランプ氏、米国からソマリアへの送金を禁じる大統領令に署名"
+  },
+  "rank": 8,
+  "src": [
+   {
+    "at": "2026-12-31T06:53:45+00:00",
+    "l": "en",
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+   }
+  ],
+  "id": "20261231-somalia"
+ },
+ {
+  "at": "2026-12-31T19:16:00+09:00",
+  "cat": "japan",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "According to Jiji Press, a Chinese defense ministry spokesperson condemned the revision of Japan's three security-related documents at a news briefing on December 31. The spokesperson said Japan had \"sent an extremely dangerous signal\" and that China \"must stop Japan's new militarism with strong action.\"",
+    "The spokesperson also accused Japan of crudely interfering in China's internal affairs and meddling in the Taiwan issue. Jiji reports that China may step up military activity around Japan and Taiwan.",
+    "The three documents set out Japan's basic diplomatic and defense policy. The remarks show that tensions between Tokyo and Beijing continue, and attention now turns to what concrete steps China takes."
+   ],
+   "s": "A Chinese defense ministry spokesperson strongly criticized Japan's revision of its three security documents and said China must stop Japan through action.",
+   "t": "China's defense ministry condemns Japan's revised security documents, vows to \"stop new militarism\""
+  },
+  "ja": {
+   "b": [
+    "時事通信によると、中国国防省の報道官は12月31日の記者会見で、日本の安全保障関連3文書の改定を非難しました。「日本は極めて危険なシグナルを発信した」と主張し、「強力な行動で日本の新型軍国主義を阻止しなければならない」と述べました。",
+    "報道官はさらに、日本が中国の内政に乱暴に干渉し、台湾問題にも口出ししていると批判しました。時事は、中国が日本や台湾の周辺で軍事的な動きを強める可能性があると伝えています。",
+    "3文書は日本の外交・防衛の基本方針を定めるものです。今回の発言は、日中の緊張が続いていることを示しており、今後の中国側の具体的な動きが注目されます。"
+   ],
+   "s": "中国国防省の報道官が、日本の安全保障関連3文書の改定を強く批判し、行動で阻止すると述べました。",
+   "t": "中国国防省、日本の安保3文書改定を非難　「新型軍国主義を阻止する」"
+  },
+  "rank": 9,
+  "src": [
+   {
+    "at": "2026-12-31T19:16:00+09:00",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123100441&g=int"
+   }
+  ],
+  "id": "20261231-chinadef"
+ },
+ {
+  "at": "2026-12-31T13:10:36+09:00",
+  "cat": "japan",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "According to Kyodo News, Prime Minister Sanae Takaichi said on December 31 that false messages in her name have been sent directly to foreign leaders and government bodies.",
+    "She posted the same message in Japanese and English on X, asking that \"if you receive a message of uncertain authenticity, please confirm it through the Japanese government.\" She did not describe the content of the messages or how they were sent.",
+    "Who sent them, why, and whether any harm was done are not yet known. Impersonating senior officials has become easier with social media and AI tools that can fake text and voice. This account rests on the Kyodo report alone, so follow-up reporting is worth watching."
+   ],
+   "s": "Prime Minister Takaichi said bogus messages using her name have been sent to foreign leaders and governments, and asked recipients to check with Tokyo.",
+   "t": "Fake messages in PM Takaichi's name sent to foreign leaders; she urges verification through the government"
+  },
+  "ja": {
+   "b": [
+    "共同通信によると、高市早苗首相は12月31日、自身の名前をかたった偽のメッセージが、外国の首脳や政府機関へ直接送られる事案が確認されていると明らかにしました。",
+    "首相はX（旧ツイッター）に日本語と英語で同じ内容を投稿し、「真偽が分からない連絡を受け取ったときは、日本政府を通じて確認してほしい」と呼びかけました。メッセージの中身や送り方については触れていません。",
+    "誰がなぜ送ったのか、被害があったのかは今のところ分かっていません。要人になりすます手口は、SNSやAIで偽の文面や音声を作りやすくなったことで増えています。この件は共同通信の配信のみで確認したため、今後の続報に注意が必要です。"
+   ],
+   "s": "高市首相は、自分の名前をかたった偽の連絡が海外の首脳や政府機関に送られていると明かし、注意を呼びかけました。",
+   "t": "高市首相をかたる偽メッセージが外国首脳に　首相「真偽不明なら政府に確認を」"
+  },
+  "rank": 10,
+  "src": [
+   {
+    "at": "2026-12-31T13:10:36+09:00",
+    "l": "ja",
+    "n": "Yahoo!ニュース（共同通信）",
+    "u": "https://news.yahoo.co.jp/articles/8c6f07e55f6c238f87e736dfa04240caef6c4fb5"
+   }
+  ],
+  "id": "20261231-fakemsg"
+ },
+ {
+  "at": "2026-12-31T22:21:00+09:00",
+  "cat": "sports",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "In Tokyo's Ota ward, Daiya Kira (Shisei) stopped Venezuela's Jean Carlos Vargas in 2:23 of round nine to win the vacant WBA flyweight title, adding to his WBA light flyweight belt. Doing it in his sixth pro fight beats the eight fights it took Naoya Inoue and Koki Tanaka, the fastest for a Japanese man. He floored Vargas three times in the ninth and is now 6-0 with 5 KOs. Kira said he wants to unify all four major belts as long as his weight allows.",
+    "On the same card, Ioka, a four-division world champion, fought the Philippines' Raymart Gaballo to decide the IBF bantamweight No. 2 spot as a comeback bid. He lost by TKO at the end of the first round. At the press conference he announced his retirement: \"The result is everything in this world. Since this has happened, I have to accept it. My boxing life ends here.\"",
+    "It was a day that felt like a changing of the guard: the young champion moves up and keeps challenging, while a long-time top fighter leaves the ring."
+   ],
+   "s": "At a New Year's Eve boxing card, 23-year-old Daiya Kira became a two-division world champion faster than any Japanese man, while 37-year-old Kazuto Ioka retired after a first-round TKO loss.",
+   "t": "Daiya Kira wins second world title in just six fights; Kazuto Ioka loses and announces retirement"
+  },
+  "fig": {
+   "en": "6th fight",
+   "ja": "6戦目"
+  },
+  "ja": {
+   "b": [
+    "東京・大田区で行われたWBAフライ級王座決定戦で、吉良大弥選手（志成）がベネズエラのバルガス選手に9回2分23秒TKOで勝ちました。ライトフライ級に続く2階級制覇で、プロ6戦目での達成は、井上尚弥選手と田中恒成選手の8戦目を抜く日本男子最速です。9回に3度のダウンを奪って決着をつけ、戦績は6戦全勝（5KO）になりました。吉良選手は「体重が許す限り4団体統一を目指す」と話しています。",
+    "同じ日のIBFバンタム級2位決定戦では、4階級制覇の実績がある37歳の井岡一翔選手が、再起を懸けてフィリピンのガバリョ選手と対戦し、1回終了TKOで敗れました。試合後の会見で「結果が全ての世界。こうなった以上、受け入れるしかない。僕のボクシング人生はここまで」と述べ、引退を表明しました。",
+    "世代交代を象徴するような一日で、若い王者は階級を上げて挑戦を続け、長年トップを走った選手はリングを去ることになりました。"
+   ],
+   "s": "大みそかのボクシングで、23歳の吉良大弥が日本男子最速で2階級制覇。37歳の井岡一翔は1回TKO負けの後、引退を発表しました。",
+   "t": "吉良大弥が6戦目で世界2階級制覇　井岡一翔は敗れて引退を表明"
+  },
+  "rank": 11,
+  "src": [
+   {
+    "at": "2026-12-31T22:21:00+09:00",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123100447&g=spo"
+   },
+   {
+    "at": "2026-12-31T20:43:00+09:00",
+    "l": "ja",
+    "n": "時事通信",
+    "u": "https://www.jiji.com/jc/article?k=2026123100484&g=spo"
+   }
+  ],
+  "id": "20261231-boxing"
+ },
+ {
+  "at": "2026-12-31T11:31:56+00:00",
+  "cat": "entertainment",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "According to its label BigHit Music, BTS sold out all 77 dates of the 2026 \"Arirang\" tour in 30 cities and played to 4.83 million people. The tour opened in April in Goyang, South Korea, went through Europe, the Americas and other parts of Asia, and ended with Jakarta shows on December 26, 27 and 29. The biggest crowds came in Paris in July and Kuala Lumpur in December, with roughly 92,000 people at each show.",
+    "Industry charts also put BTS first. Pollstar ranked the group No. 1 on its worldwide touring chart with $771.5 million and about 3.82 million tickets over 62 shows, just ahead of Bruno Mars at $769.2 million. Billboard also placed BTS first on its year-end tours chart with $586.3 million over 48 shows, the highest annual gross ever reported to its Boxscore service, beating Beyonce's $570.5 million in 2023.",
+    "The tour shares its name with the album released in March, the group's first as a full group in nearly four years. No Korean act had previously topped either chart."
+   ],
+   "s": "BTS wrapped its \"Arirang\" world tour, which its label says drew 4.83 million people across 77 sold-out shows in 30 cities.",
+   "t": "BTS ends 2026 world tour with 77 sellouts and 4.83 million fans"
+  },
+  "fig": {
+   "en": "4.83M",
+   "ja": "483万人"
+  },
+  "ja": {
+   "b": [
+    "所属会社のBigHit Musicによると、BTSは2026年の「ARIRANG」ツアーで30都市・77公演をすべて完売させ、483万人を動員しました。4月に韓国・高陽で始まり、欧州や米州、アジアを回って、12月26・27・29日のジャカルタ公演で締めくくりました。観客が最も多かったのは7月のパリと12月のクアラルンプールで、それぞれ約9万2千人でした。",
+    "業界の集計でも首位でした。ポールスターの世界ツアーランキングでは、収入7億7150万ドル、62公演で約382万枚のチケットで1位です。2位のブルーノ・マーズは7億6920万ドルでした。ビルボードの年間ツアーランキングでも1位で、48公演で5億8630万ドルと、同社の集計で過去最高の年間収入になりました。これまではビヨンセの5億7050万ドル（2023年）が最高でした。",
+    "ツアー名は、3月に発売したアルバム「ARIRANG」と同じです。グループとして約4年ぶりの新作でした。韓国のアーティストがどちらのランキングでも首位に立つのは初めてです。"
+   ],
+   "s": "BTSが今年の世界ツアー「ARIRANG」を終え、30都市で77公演、計483万人を集めたと所属会社が発表しました。",
+   "t": "BTSのワールドツアー、2026年は77公演すべて完売　483万人を動員"
+  },
+  "rank": 12,
+  "src": [
+   {
+    "at": "2026-12-31T11:31:56+00:00",
+    "l": "en",
+    "n": "Variety",
+    "u": "https://variety.com/2026/music/global/bts-sells-out-77-arirang-world-tour-shows-2026-1236986841/"
+   }
+  ],
+  "id": "20261231-bts"
+ },
+ {
+  "at": "2026-12-30T15:32:19+00:00",
+  "cat": "tech",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "The BBC reports that audio of Meta's Chief AI Officer, Wang, has leaked. The comments were made last summer at a private retreat for Silicon Valley start-up founders, and the New York Times obtained the audio. Wang also suggested AI could outperform humans in business and change how wealth is distributed.",
+    "Wang apologized on X, calling his language \"totally dumb\" and \"wrong.\" In a statement sent to the BBC by Meta, he said he had been asked to \"explore provocative scenarios\" about AI's future and that the excerpts were \"clearly taken out of context.\"",
+    "Because he leads Meta's AI work, the remarks have drawn attention to how its leaders think about AI's effect on society."
+   ],
+   "s": "Meta's chief AI officer apologized after reports of audio in which he used offensive language and called humans \"stupid\" at a private event.",
+   "t": "Meta's AI chief apologizes after leaked audio of a slur and calling humans \"stupid\""
+  },
+  "ja": {
+   "b": [
+    "BBCによると、メタの最高AI責任者であるワン氏の発言を収めた音声が流出しました。発言は昨年夏、シリコンバレーのスタートアップ創業者向けの非公開の会合でのもので、ニューヨーク・タイムズが入手して報じました。ワン氏は、AIが将来ビジネスで人間を上回り、富の配分を変える可能性にも触れました。",
+    "ワン氏はXで、使った言葉を「まったくばかげていて間違っていた」と謝罪しました。メタがBBCに出した声明では、「AIの将来について挑発的なシナリオを検討するよう求められた」もので、抜粋は「文脈から切り離されている」と説明しました。",
+    "AI開発を率いる立場の人物の言葉だけに、AIが社会に与える影響をどう考えているのかが注目されています。"
+   ],
+   "s": "米メタのAI最高責任者が、非公開の集まりで差別的な言葉を使い、人間を「ばか」と呼んだ音声が報じられ、謝罪しました。",
+   "t": "メタのAI責任者が謝罪　流出音声で侮蔑的な言葉、「人間はばか」と発言"
+  },
+  "rank": 13,
+  "src": [
+   {
+    "at": "2026-12-30T15:32:19+00:00",
+    "l": "en",
+    "n": "BBC News",
+    "u": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+   }
+  ],
+  "id": "20261231-meta"
+ },
+ {
+  "at": "2026-12-31T12:57:29+09:00",
+  "cat": "entertainment",
+  "date": "2026-12-31",
+  "en": {
+   "b": [
+    "According to Sankei Digital, Taichi Kokubun (52), the former TOKIO member who had been on hiatus, appeared by surprise on December 31 in the pre-show for Netflix's \"COUNTDOWN CONCERT 2026-2027 STARTO to WORLD,\" a year-end concert featuring STARTO ENTERTAINMENT artists.",
+    "Kokubun stopped working after Nippon TV determined in June 2025 that he had committed compliance violations. The appearance is his first public activity in roughly a year and a half.",
+    "The article we read does not say what his plans are going forward or how the appearance came about."
+   ],
+   "s": "Former TOKIO member Taichi Kokubun made a surprise appearance on a pre-show for a Netflix New Year's countdown concert, his first activity in about 1.5 years.",
+   "t": "Taichi Kokubun, on hiatus, resumes activity after about a year and a half with surprise appearance"
+  },
+  "ja": {
+   "b": [
+    "産経デジタルによると、活動休止中だった元TOKIOの国分太一さん（52）が12月31日、Netflixが配信するSTARTO ENTERTAINMENT所属アーティストの年末カウントダウンコンサート「COUNTDOWN CONCERT 2026－2027 STARTO to WORLD」の事前番組にサプライズで出演しました。",
+    "国分さんは2025年6月、日本テレビからコンプライアンス違反を認定され、活動を休んでいました。今回の出演は、それ以来およそ1年半ぶりの表立った活動です。",
+    "今後の仕事の予定や、出演の経緯については、今回確認した記事では触れられていません。"
+   ],
+   "s": "元TOKIOの国分太一さんが、Netflixの年越しコンサートの事前番組に突然出演し、活動を再開しました。",
+   "t": "活動休止中の国分太一さん、約1年半ぶりに活動再開　Netflixの年越し番組にサプライズ出演"
+  },
+  "rank": 14,
+  "src": [
+   {
+    "at": "2026-12-31T12:57:29+09:00",
+    "l": "ja",
+    "n": "Yahoo!ニュース（産経デジタル）",
+    "u": "https://news.yahoo.co.jp/articles/ff3f7a95a8e61357ffe54331ff16f9b46abec0a7"
+   }
+  ],
+  "id": "20261231-kokubun"
+ },
+ {
   "at": "2026-12-30T08:00:00+09:00",
   "cat": "usa",
   "date": "2026-12-30",
